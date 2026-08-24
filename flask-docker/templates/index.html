@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rick Solis</title>
+<meta name="description" content="Rick Solis — data visualization and analytics. Interactive P&amp;L visualization tool and project portfolio.">
+<style>
+  :root {
+    --bg: #0f1419;
+    --surface: #171e26;
+    --border: #2a3441;
+    --text: #e8edf2;
+    --muted: #9aa7b4;
+    --accent: #4da3ff;
+    --accent-hover: #77b9ff;
+    --green: #3ecf8e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 3rem;
+  }
+  header h1 {
+    font-size: 2.2rem;
+    letter-spacing: -0.02em;
+  }
+  header p.tagline {
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin-top: 0.35rem;
+  }
+  .links {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #0b1017;
+  }
+  .btn.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+  .btn svg { width: 18px; height: 18px; fill: currentColor; }
+  section.project {
+    margin-top: 3.5rem;
+    padding: 1.75rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  section.project h2 {
+    font-size: 1.35rem;
+    letter-spacing: -0.01em;
+  }
+  section.project .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--green);
+    border: 1px solid var(--green);
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    margin-bottom: 0.75rem;
+  }
+  section.project p { color: var(--muted); margin-top: 0.75rem; }
+  section.project ul {
+    margin: 0.9rem 0 0 1.2rem;
+    color: var(--muted);
+  }
+  section.project ul li { margin-top: 0.35rem; }
+  section.project .cta { margin-top: 1.4rem; }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Rick Solis</h1>
+    <p class="tagline">Data visualization &amp; analytics — turning financial data into something you can actually read.</p>
+    <div class="links">
+      <a class="btn primary" href="/pnl">View the P&amp;L Visualization Tool</a>
+      <a class="btn" href="https://github.com/ricksolis" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </header>
+
+  <section class="project">
+    <span class="badge">Featured Project</span>
+    <h2>P&amp;L Visualization Tool</h2>
+    <p>
+      Profit and loss statements exported from accounting software almost always come out
+      the same way: a wall of rows and columns. That format is fine for bookkeeping, but
+      it makes it hard to quickly see what actually drives the numbers.
+    </p>
+    <p>
+      I built this tool to visualize a P&amp;L statement instead — a dynamic, interactive
+      view of revenue, costs, and margins that makes the story behind the statement
+      immediately readable.
+    </p>
+    <ul>
+      <li>Interactive charts instead of static tables — hover, drill in, and explore.</li>
+      <li>Shows how revenue flows down to net income at a glance.</li>
+      <li>Built to work with the tabular exports accounting programs already produce.</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="/pnl">Open the live demo →</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Find more of my work on <a href="https://github.com/ricksolis" target="_blank" rel="noopener">GitHub</a> · ricksolis.com</p>
+  </footer>
+</div>
+</body>
+</html>
